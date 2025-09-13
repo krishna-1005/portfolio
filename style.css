@@ -1,0 +1,295 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+
+body{
+    background-color: rgb(26, 23, 23);
+}
+
+.logo{
+    font-size: 20px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+}
+
+.nav a{
+    text-decoration: none;
+    color: white;
+    margin: 10px;
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.nav:hover{
+    text-underline-position: below;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.intro{
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin:30px;
+    margin-top: 50px;
+}
+
+.intro h1{
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size : 36px;
+    line-height : 1.2 (to keep it tight but readable);
+    color: White (#ffffff);
+}
+
+.intro h2{
+    font-family: 'Inter', sans-serif;
+    font-size : clamp(3px, 6vw, 50px);
+    margin-top: -10px;
+    margin-bottom: 15px;
+    font-weight: 400;
+    /* line-height : 1.2 (to keep it tight but readable); */
+    color: White (#ffffff);
+}
+
+.intro h3{
+    font-family: 'Inter', sans-serif;
+    font-size: 22px;
+    margin-top: -10px;
+    margin-bottom: 15px;
+    font-weight: 400;
+    color: #a0a0a0;
+}
+
+.projects h2{
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 30px;
+    font-size: 40px;
+    font-weight: 450;
+}
+
+.card1{
+    width: 290px;
+    height:400px;
+    background-color: rgb(40, 38, 38);
+    margin: 90px;
+    border-radius: 10px;
+    display: inline-block; 
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: -10px;
+    text-align: center;
+}
+
+.card1:hover{
+  transform: scale(1.05);
+  transition: transform 0.3s ease-in-out;
+  color: rgb(255, 255, 255);
+}
+
+.card1:hover{
+  transform: scale(1.05);
+  transition: transform 0.2s ease-in-out;
+  color: rgb(255, 255, 255);
+  /* background-color: #000000;    */
+  border: 1px solid orange; 
+  box-shadow: 0 4px 15px rgb(255, 255, 255);
+}
+
+.card2:hover{
+  transform: scale(1.05);
+  transition: transform 0.3s ease-in-out;
+  color: rgb(255, 255, 255);
+}
+
+.card2:hover{
+  transform: scale(1.05);
+  transition: transform 0.2s ease-in-out;
+  color: rgb(255, 255, 255);
+  /* background-color: #000000;    */
+  border: 1px solid orange; 
+  box-shadow: 0 4px 15px rgb(255, 255, 255);
+}
+
+.card3:hover{
+  transform: scale(1.05);
+  transition: transform 0.3s ease-in-out;
+  color: rgb(255, 255, 255);
+}
+
+.card3:hover{
+  transform: scale(1.05);
+  transition: transform 0.2s ease-in-out;
+  color: rgb(255, 255, 255);
+  /* background-color: #000000;    */
+  border: 1px solid orange; 
+  box-shadow: 0 4px 15px rgb(255, 255, 255);
+}
+
+
+.card1 h3{
+    margin-top: -5px;
+    font-weight: 450;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.card1 p{
+    margin: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    color: rgb(169, 169, 169);
+}
+
+.card1 img{
+    width: 270px;
+    height: 250px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    margin-right: 5px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+
+.card2{
+    width: 290px;
+    height:400px;
+    background-color: rgb(40, 38, 38);
+    margin: 85px;
+    border-radius: 10px;
+    display: inline-block;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: -10px;
+    text-align: center;
+}
+
+
+.card2 img{
+    width: 270px;
+    height: 250px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    margin-right: 5px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+
+.card2 h3{
+    margin-top: -5px;
+    font-weight: 450;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.card2 p{
+    margin: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    color: rgb(169, 169, 169);
+}
+
+.card3{
+    width: 290px;
+    height:400px;
+    background-color: rgb(40, 38, 38);
+    margin: 85px;
+    border-radius: 10px;
+    display: inline-block;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: -10px;
+    text-align: center;
+}
+
+.card3 img{
+    width: 270px;
+    height: 250px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    margin-right: 5px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+
+.card3 p{
+    margin: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    color: rgb(169, 169, 169);
+}
+
+.card3 h3{
+    margin-top: -5px;
+    font-weight: 450;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.contact h2{
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size : 30px;
+    color: white;
+    margin: 35px;
+    margin-bottom: 20px;
+}
+
+.contact p{
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    font-size : 18px;
+    color: rgb(90, 83, 83);
+    margin: 40px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.contact a{
+    color: white;
+    text-decoration: none;
+    /* margin: 20px; */
+    font-size: 15px;
+}
+
+.email i{
+    color: rgb(151, 139, 139);
+    margin: 10px;
+    width: 20px;
+    font-size: 15px;
+    margin-left: 40px;
+}
+
+.linkedin i{
+    color: rgb(151, 139, 139);
+    margin: 10px;
+    width: 20px;
+    font-size: 15px;
+    margin-left: 40px;
+}
+
+.github i{
+    color: rgb(151, 139, 139);
+    margin: 10px;
+    width: 20px;
+    font-size: 15px;
+    margin-left: 40px;
+}
